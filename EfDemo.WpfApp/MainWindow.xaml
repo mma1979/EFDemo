@@ -1,0 +1,34 @@
+﻿<Window x:Class="EfDemo.WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:EfDemo.WpfApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+
+    <StackPanel Orientation="Vertical">
+
+        <StackPanel Orientation="Horizontal">
+            <Label x:Name="label" Content="Search:" Margin="5,0,0,0"/>
+            <TextBox x:Name="searchTextBox" Width="200" Margin="5,0,0,0"/>
+            <Button x:Name="searchButton" Content="Search" Margin="5,0,0,0" Click="SearchButton_Click"/>
+        </StackPanel>
+        <DataGrid x:Name="grid" x:Uid="grid" Grid.ColumnSpan="3"  CurrentCellChanged="grid_CurrentCellChanged"  />
+
+        <StackPanel Orientation="Horizontal" Margin="5">
+            <Label x:Name="label2" Content="City Name:" Margin="5,0,0,0"/>
+            <TextBox x:Name="newCityTextBox" Width="200" Margin="5,0,0,0"/>
+            <Button x:Name="insertButton" Content="Add City" Margin="5,0,0,0" Click="insertButton_Click"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="5">
+            <Label x:Name="label3" Content="City Name:" Margin="5,0,0,0"/>
+            <TextBox x:Name="updateCityTextBox" Width="200" Margin="5,0,0,0"/>
+            <Button x:Name="UpdateButton" Content="Update City" Margin="5,0,0,0" Click="UpdateButton_Click"/>
+            <Button x:Name="DeleteButton" Content="Delete City" Margin="5,0,0,0" Click="DeleteButton_Click"/>
+
+            <Button x:Name="SHowCustomersButton" Content="Delete City" Margin="5,0,0,0" Click="SHowCustomersButton_Click"/>
+        </StackPanel>
+    </StackPanel>
+
+</Window>
